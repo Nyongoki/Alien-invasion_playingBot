@@ -1,0 +1,1289 @@
+[
+  {
+    "timestamp": "2026-03-19T06:45:45",
+    "reason": "ships_depleted",
+    "level": 29,
+    "wave": 29,
+    "score": 2345214,
+    "ships_left": 0,
+    "duration_seconds": 307.7
+  },
+  {
+    "timestamp": "2026-03-19T06:21:47",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1815352,
+    "ships_left": 0,
+    "duration_seconds": 277.3
+  },
+  {
+    "timestamp": "2026-03-19T05:44:58",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1814042,
+    "ships_left": 0,
+    "duration_seconds": 314.4
+  },
+  {
+    "timestamp": "2026-03-19T07:44:28",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1805216,
+    "ships_left": 0,
+    "duration_seconds": 337.5
+  },
+  {
+    "timestamp": "2026-03-19T02:11:12",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1795038,
+    "ships_left": 0,
+    "duration_seconds": 346.2
+  },
+  {
+    "timestamp": "2026-03-19T01:02:25",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1794646,
+    "ships_left": 0,
+    "duration_seconds": 310.4
+  },
+  {
+    "timestamp": "2026-03-19T02:47:57",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1773762,
+    "ships_left": 0,
+    "duration_seconds": 312.3
+  },
+  {
+    "timestamp": "2026-03-19T07:54:39",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1768143,
+    "ships_left": 0,
+    "duration_seconds": 327.0
+  },
+  {
+    "timestamp": "2026-03-19T01:53:00",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1767472,
+    "ships_left": 0,
+    "duration_seconds": 294.0
+  },
+  {
+    "timestamp": "2026-03-19T02:23:33",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1766149,
+    "ships_left": 0,
+    "duration_seconds": 350.2
+  },
+  {
+    "timestamp": "2026-03-19T06:09:42",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1765983,
+    "ships_left": 0,
+    "duration_seconds": 322.6
+  },
+  {
+    "timestamp": "2026-03-19T05:55:17",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1762935,
+    "ships_left": 0,
+    "duration_seconds": 327.3
+  },
+  {
+    "timestamp": "2026-03-19T08:03:09",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1761129,
+    "ships_left": 0,
+    "duration_seconds": 309.1
+  },
+  {
+    "timestamp": "2026-03-19T05:34:48",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1756903,
+    "ships_left": 0,
+    "duration_seconds": 298.8
+  },
+  {
+    "timestamp": "2026-03-19T02:05:24",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1753157,
+    "ships_left": 0,
+    "duration_seconds": 306.6
+  },
+  {
+    "timestamp": "2026-03-19T08:22:47",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1752610,
+    "ships_left": 0,
+    "duration_seconds": 329.3
+  },
+  {
+    "timestamp": "2026-03-19T01:28:09",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1741545,
+    "ships_left": 0,
+    "duration_seconds": 316.8
+  },
+  {
+    "timestamp": "2026-03-19T08:17:16",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1721023,
+    "ships_left": 0,
+    "duration_seconds": 305.9
+  },
+  {
+    "timestamp": "2026-03-19T05:04:47",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1719610,
+    "ships_left": 0,
+    "duration_seconds": 316.1
+  },
+  {
+    "timestamp": "2026-03-19T04:51:57",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1712236,
+    "ships_left": 0,
+    "duration_seconds": 330.0
+  },
+  {
+    "timestamp": "2026-03-19T04:57:39",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1705734,
+    "ships_left": 0,
+    "duration_seconds": 340.8
+  },
+  {
+    "timestamp": "2026-03-19T03:26:30",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1696703,
+    "ships_left": 0,
+    "duration_seconds": 315.9
+  },
+  {
+    "timestamp": "2026-03-19T00:52:07",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1692011,
+    "ships_left": 0,
+    "duration_seconds": 311.0
+  },
+  {
+    "timestamp": "2026-03-19T07:05:28",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1673653,
+    "ships_left": 0,
+    "duration_seconds": 326.2
+  },
+  {
+    "timestamp": "2026-03-19T01:07:33",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1667292,
+    "ships_left": 0,
+    "duration_seconds": 307.1
+  },
+  {
+    "timestamp": "2026-03-19T05:15:05",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1664013,
+    "ships_left": 0,
+    "duration_seconds": 319.5
+  },
+  {
+    "timestamp": "2026-03-19T04:14:54",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1657721,
+    "ships_left": 0,
+    "duration_seconds": 310.7
+  },
+  {
+    "timestamp": "2026-03-19T02:42:43",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1647965,
+    "ships_left": 0,
+    "duration_seconds": 317.9
+  },
+  {
+    "timestamp": "2026-03-19T02:37:24",
+    "reason": "ships_depleted",
+    "level": 27,
+    "wave": 27,
+    "score": 1589070,
+    "ships_left": 0,
+    "duration_seconds": 347.0
+  },
+  {
+    "timestamp": "2026-03-19T04:28:25",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1274069,
+    "ships_left": 0,
+    "duration_seconds": 294.5
+  },
+  {
+    "timestamp": "2026-03-19T09:10:27",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1194093,
+    "ships_left": 0,
+    "duration_seconds": 290.9
+  },
+  {
+    "timestamp": "2026-03-19T04:33:20",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1185961,
+    "ships_left": 0,
+    "duration_seconds": 294.0
+  },
+  {
+    "timestamp": "2026-03-19T01:46:02",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1172697,
+    "ships_left": 0,
+    "duration_seconds": 296.0
+  },
+  {
+    "timestamp": "2026-03-19T05:09:44",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1165437,
+    "ships_left": 0,
+    "duration_seconds": 296.6
+  },
+  {
+    "timestamp": "2026-03-19T09:01:38",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1162995,
+    "ships_left": 0,
+    "duration_seconds": 285.0
+  },
+  {
+    "timestamp": "2026-03-19T07:49:11",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1160166,
+    "ships_left": 0,
+    "duration_seconds": 281.6
+  },
+  {
+    "timestamp": "2026-03-19T03:57:38",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1159265,
+    "ships_left": 0,
+    "duration_seconds": 288.4
+  },
+  {
+    "timestamp": "2026-03-19T07:00:01",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1156911,
+    "ships_left": 0,
+    "duration_seconds": 290.9
+  },
+  {
+    "timestamp": "2026-03-19T03:06:44",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1154005,
+    "ships_left": 0,
+    "duration_seconds": 262.7
+  },
+  {
+    "timestamp": "2026-03-19T02:17:41",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1153603,
+    "ships_left": 0,
+    "duration_seconds": 284.9
+  },
+  {
+    "timestamp": "2026-03-19T07:38:50",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1151423,
+    "ships_left": 0,
+    "duration_seconds": 284.6
+  },
+  {
+    "timestamp": "2026-03-19T07:12:09",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1150672,
+    "ships_left": 0,
+    "duration_seconds": 295.7
+  },
+  {
+    "timestamp": "2026-03-19T02:00:16",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1145908,
+    "ships_left": 0,
+    "duration_seconds": 295.0
+  },
+  {
+    "timestamp": "2026-03-19T07:34:04",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1143318,
+    "ships_left": 0,
+    "duration_seconds": 288.5
+  },
+  {
+    "timestamp": "2026-03-19T00:57:13",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1125001,
+    "ships_left": 0,
+    "duration_seconds": 304.5
+  },
+  {
+    "timestamp": "2026-03-19T07:21:49",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1116900,
+    "ships_left": 0,
+    "duration_seconds": 297.5
+  },
+  {
+    "timestamp": "2026-03-19T01:20:48",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1116396,
+    "ships_left": 0,
+    "duration_seconds": 279.3
+  },
+  {
+    "timestamp": "2026-03-19T07:16:50",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1112734,
+    "ships_left": 0,
+    "duration_seconds": 280.1
+  },
+  {
+    "timestamp": "2026-03-19T04:23:29",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1099041,
+    "ships_left": 0,
+    "duration_seconds": 296.6
+  },
+  {
+    "timestamp": "2026-03-19T05:20:16",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1095808,
+    "ships_left": 0,
+    "duration_seconds": 310.1
+  },
+  {
+    "timestamp": "2026-03-19T02:58:37",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1094179,
+    "ships_left": 0,
+    "duration_seconds": 277.4
+  },
+  {
+    "timestamp": "2026-03-19T05:49:49",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1094148,
+    "ships_left": 0,
+    "duration_seconds": 289.8
+  },
+  {
+    "timestamp": "2026-03-19T03:48:57",
+    "reason": "ships_depleted",
+    "level": 23,
+    "wave": 23,
+    "score": 1057165,
+    "ships_left": 0,
+    "duration_seconds": 287.5
+  },
+  {
+    "timestamp": "2026-03-19T01:16:08",
+    "reason": "ships_depleted",
+    "level": 22,
+    "wave": 22,
+    "score": 999725,
+    "ships_left": 0,
+    "duration_seconds": 287.0
+  },
+  {
+    "timestamp": "2026-03-19T02:29:41",
+    "reason": "ships_depleted",
+    "level": 21,
+    "wave": 21,
+    "score": 896480,
+    "ships_left": 0,
+    "duration_seconds": 262.1
+  },
+  {
+    "timestamp": "2026-03-19T01:33:05",
+    "reason": "ships_depleted",
+    "level": 21,
+    "wave": 21,
+    "score": 884149,
+    "ships_left": 0,
+    "duration_seconds": 294.2
+  },
+  {
+    "timestamp": "2026-03-19T06:40:36",
+    "reason": "ships_depleted",
+    "level": 21,
+    "wave": 21,
+    "score": 879171,
+    "ships_left": 0,
+    "duration_seconds": 247.0
+  },
+  {
+    "timestamp": "2026-03-19T02:52:10",
+    "reason": "ships_depleted",
+    "level": 21,
+    "wave": 21,
+    "score": 862178,
+    "ships_left": 0,
+    "duration_seconds": 252.3
+  },
+  {
+    "timestamp": "2026-03-19T04:07:51",
+    "reason": "ships_depleted",
+    "level": 21,
+    "wave": 21,
+    "score": 860156,
+    "ships_left": 0,
+    "duration_seconds": 253.3
+  },
+  {
+    "timestamp": "2026-03-19T04:37:34",
+    "reason": "ships_depleted",
+    "level": 21,
+    "wave": 21,
+    "score": 852399,
+    "ships_left": 0,
+    "duration_seconds": 252.8
+  },
+  {
+    "timestamp": "2026-03-19T06:55:09",
+    "reason": "ships_depleted",
+    "level": 21,
+    "wave": 21,
+    "score": 842136,
+    "ships_left": 0,
+    "duration_seconds": 243.9
+  },
+  {
+    "timestamp": "2026-03-19T03:21:13",
+    "reason": "ships_depleted",
+    "level": 21,
+    "wave": 21,
+    "score": 836625,
+    "ships_left": 0,
+    "duration_seconds": 258.0
+  },
+  {
+    "timestamp": "2026-03-19T06:30:21",
+    "reason": "ships_depleted",
+    "level": 21,
+    "wave": 21,
+    "score": 814561,
+    "ships_left": 0,
+    "duration_seconds": 251.1
+  },
+  {
+    "timestamp": "2026-03-19T08:12:09",
+    "reason": "ships_depleted",
+    "level": 21,
+    "wave": 21,
+    "score": 814004,
+    "ships_left": 0,
+    "duration_seconds": 284.6
+  },
+  {
+    "timestamp": "2026-03-19T06:00:02",
+    "reason": "ships_depleted",
+    "level": 21,
+    "wave": 21,
+    "score": 810275,
+    "ships_left": 0,
+    "duration_seconds": 283.8
+  },
+  {
+    "timestamp": "2026-03-19T06:26:09",
+    "reason": "ships_depleted",
+    "level": 19,
+    "wave": 19,
+    "score": 780595,
+    "ships_left": 0,
+    "duration_seconds": 260.8
+  },
+  {
+    "timestamp": "2026-03-19T06:04:18",
+    "reason": "ships_depleted",
+    "level": 19,
+    "wave": 19,
+    "score": 756024,
+    "ships_left": 0,
+    "duration_seconds": 254.7
+  },
+  {
+    "timestamp": "2026-03-19T06:36:27",
+    "reason": "ships_depleted",
+    "level": 19,
+    "wave": 19,
+    "score": 710070,
+    "ships_left": 0,
+    "duration_seconds": 257.9
+  },
+  {
+    "timestamp": "2026-03-19T03:15:03",
+    "reason": "ships_depleted",
+    "level": 18,
+    "wave": 18,
+    "score": 619113,
+    "ships_left": 0,
+    "duration_seconds": 266.3
+  },
+  {
+    "timestamp": "2026-03-19T08:07:23",
+    "reason": "ships_depleted",
+    "level": 17,
+    "wave": 17,
+    "score": 618396,
+    "ships_left": 0,
+    "duration_seconds": 253.1
+  },
+  {
+    "timestamp": "2026-03-19T03:30:40",
+    "reason": "ships_depleted",
+    "level": 17,
+    "wave": 17,
+    "score": 601080,
+    "ships_left": 0,
+    "duration_seconds": 248.8
+  },
+  {
+    "timestamp": "2026-03-19T03:40:30",
+    "reason": "ships_depleted",
+    "level": 17,
+    "wave": 17,
+    "score": 592735,
+    "ships_left": 0,
+    "duration_seconds": 243.7
+  },
+  {
+    "timestamp": "2026-03-19T03:44:09",
+    "reason": "ships_depleted",
+    "level": 17,
+    "wave": 17,
+    "score": 579908,
+    "ships_left": 0,
+    "duration_seconds": 217.8
+  },
+  {
+    "timestamp": "2026-03-19T01:37:25",
+    "reason": "ships_depleted",
+    "level": 17,
+    "wave": 17,
+    "score": 576484,
+    "ships_left": 0,
+    "duration_seconds": 259.3
+  },
+  {
+    "timestamp": "2026-03-19T03:36:25",
+    "reason": "ships_depleted",
+    "level": 17,
+    "wave": 17,
+    "score": 573670,
+    "ships_left": 0,
+    "duration_seconds": 234.5
+  },
+  {
+    "timestamp": "2026-03-19T05:29:48",
+    "reason": "ships_depleted",
+    "level": 17,
+    "wave": 17,
+    "score": 560502,
+    "ships_left": 0,
+    "duration_seconds": 245.5
+  },
+  {
+    "timestamp": "2026-03-19T03:10:36",
+    "reason": "ships_depleted",
+    "level": 17,
+    "wave": 17,
+    "score": 550071,
+    "ships_left": 0,
+    "duration_seconds": 230.2
+  },
+  {
+    "timestamp": "2026-03-19T03:02:20",
+    "reason": "ships_depleted",
+    "level": 14,
+    "wave": 14,
+    "score": 527625,
+    "ships_left": 0,
+    "duration_seconds": 221.8
+  },
+  {
+    "timestamp": "2026-03-19T04:46:26",
+    "reason": "ships_depleted",
+    "level": 14,
+    "wave": 14,
+    "score": 520760,
+    "ships_left": 0,
+    "duration_seconds": 250.5
+  },
+  {
+    "timestamp": "2026-03-19T06:13:27",
+    "reason": "ships_depleted",
+    "level": 14,
+    "wave": 14,
+    "score": 479080,
+    "ships_left": 0,
+    "duration_seconds": 223.4
+  },
+  {
+    "timestamp": "2026-03-19T04:01:24",
+    "reason": "ships_depleted",
+    "level": 14,
+    "wave": 14,
+    "score": 476825,
+    "ships_left": 0,
+    "duration_seconds": 224.6
+  },
+  {
+    "timestamp": "2026-03-19T05:23:54",
+    "reason": "ships_depleted",
+    "level": 14,
+    "wave": 14,
+    "score": 476226,
+    "ships_left": 0,
+    "duration_seconds": 216.8
+  },
+  {
+    "timestamp": "2026-03-19T05:39:42",
+    "reason": "ships_depleted",
+    "level": 14,
+    "wave": 14,
+    "score": 428484,
+    "ships_left": 0,
+    "duration_seconds": 188.4
+  },
+  {
+    "timestamp": "2026-03-19T07:57:58",
+    "reason": "ships_depleted",
+    "level": 14,
+    "wave": 14,
+    "score": 425841,
+    "ships_left": 0,
+    "duration_seconds": 198.0
+  },
+  {
+    "timestamp": "2026-03-19T01:11:19",
+    "reason": "ships_depleted",
+    "level": 14,
+    "wave": 14,
+    "score": 399475,
+    "ships_left": 0,
+    "duration_seconds": 224.9
+  },
+  {
+    "timestamp": "2026-03-19T07:25:18",
+    "reason": "ships_depleted",
+    "level": 13,
+    "wave": 13,
+    "score": 374992,
+    "ships_left": 0,
+    "duration_seconds": 207.7
+  },
+  {
+    "timestamp": "2026-03-19T01:55:20",
+    "reason": "ships_depleted",
+    "level": 7,
+    "wave": 7,
+    "score": 167862,
+    "ships_left": 0,
+    "duration_seconds": 138.6
+  },
+  {
+    "timestamp": "2026-03-19T01:39:08",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 156938,
+    "ships_left": 0,
+    "duration_seconds": 102.0
+  },
+  {
+    "timestamp": "2026-03-19T04:16:44",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 151070,
+    "ships_left": 0,
+    "duration_seconds": 108.6
+  },
+  {
+    "timestamp": "2026-03-19T06:51:03",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 143502,
+    "ships_left": 0,
+    "duration_seconds": 107.0
+  },
+  {
+    "timestamp": "2026-03-19T09:13:40",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 143460,
+    "ships_left": 0,
+    "duration_seconds": 119.8
+  },
+  {
+    "timestamp": "2026-03-19T04:39:20",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 142608,
+    "ships_left": 0,
+    "duration_seconds": 104.6
+  },
+  {
+    "timestamp": "2026-03-19T09:03:36",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 140562,
+    "ships_left": 0,
+    "duration_seconds": 117.6
+  },
+  {
+    "timestamp": "2026-03-19T03:16:53",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 138348,
+    "ships_left": 0,
+    "duration_seconds": 109.1
+  },
+  {
+    "timestamp": "2026-03-19T09:05:35",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 135050,
+    "ships_left": 0,
+    "duration_seconds": 116.7
+  },
+  {
+    "timestamp": "2026-03-19T02:25:18",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 134912,
+    "ships_left": 0,
+    "duration_seconds": 103.8
+  },
+  {
+    "timestamp": "2026-03-19T04:41:21",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 134138,
+    "ships_left": 0,
+    "duration_seconds": 119.8
+  },
+  {
+    "timestamp": "2026-03-19T06:32:08",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 133820,
+    "ships_left": 0,
+    "duration_seconds": 105.9
+  },
+  {
+    "timestamp": "2026-03-19T03:50:46",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 133614,
+    "ships_left": 0,
+    "duration_seconds": 107.5
+  },
+  {
+    "timestamp": "2026-03-19T06:15:20",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 133178,
+    "ships_left": 0,
+    "duration_seconds": 112.3
+  },
+  {
+    "timestamp": "2026-03-19T07:29:14",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 131794,
+    "ships_left": 0,
+    "duration_seconds": 108.7
+  },
+  {
+    "timestamp": "2026-03-19T03:32:29",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 131197,
+    "ships_left": 0,
+    "duration_seconds": 108.2
+  },
+  {
+    "timestamp": "2026-03-19T01:22:51",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 130821,
+    "ships_left": 0,
+    "duration_seconds": 121.9
+  },
+  {
+    "timestamp": "2026-03-19T02:12:55",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 130794,
+    "ships_left": 0,
+    "duration_seconds": 102.6
+  },
+  {
+    "timestamp": "2026-03-19T07:27:24",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 130720,
+    "ships_left": 0,
+    "duration_seconds": 124.9
+  },
+  {
+    "timestamp": "2026-03-19T05:36:33",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 130006,
+    "ships_left": 0,
+    "duration_seconds": 102.8
+  },
+  {
+    "timestamp": "2026-03-19T07:07:12",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 129858,
+    "ships_left": 0,
+    "duration_seconds": 102.9
+  },
+  {
+    "timestamp": "2026-03-19T04:03:36",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 129807,
+    "ships_left": 0,
+    "duration_seconds": 130.9
+  },
+  {
+    "timestamp": "2026-03-19T01:48:05",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 129164,
+    "ships_left": 0,
+    "duration_seconds": 122.3
+  },
+  {
+    "timestamp": "2026-03-19T05:25:42",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 129088,
+    "ships_left": 0,
+    "duration_seconds": 106.0
+  },
+  {
+    "timestamp": "2026-03-19T02:53:59",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 128713,
+    "ships_left": 0,
+    "duration_seconds": 107.5
+  },
+  {
+    "timestamp": "2026-03-19T06:49:15",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 128612,
+    "ships_left": 0,
+    "duration_seconds": 103.5
+  },
+  {
+    "timestamp": "2026-03-19T06:17:08",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 127828,
+    "ships_left": 0,
+    "duration_seconds": 107.0
+  },
+  {
+    "timestamp": "2026-03-19T04:18:32",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 127415,
+    "ships_left": 0,
+    "duration_seconds": 106.7
+  },
+  {
+    "timestamp": "2026-03-19T03:52:49",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 126812,
+    "ships_left": 0,
+    "duration_seconds": 121.5
+  },
+  {
+    "timestamp": "2026-03-19T01:41:04",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 126375,
+    "ships_left": 0,
+    "duration_seconds": 114.8
+  },
+  {
+    "timestamp": "2026-03-19T04:09:42",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 126244,
+    "ships_left": 0,
+    "duration_seconds": 110.0
+  },
+  {
+    "timestamp": "2026-03-19T04:59:29",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 125797,
+    "ships_left": 0,
+    "duration_seconds": 108.9
+  },
+  {
+    "timestamp": "2026-03-19T10:38:43",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 124752,
+    "ships_left": 0,
+    "duration_seconds": 103.8
+  },
+  {
+    "timestamp": "2026-03-19T02:31:36",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 123695,
+    "ships_left": 0,
+    "duration_seconds": 113.3
+  },
+  {
+    "timestamp": "2026-03-19T09:46:38",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 123012,
+    "ships_left": 0,
+    "duration_seconds": 110.6
+  },
+  {
+    "timestamp": "2026-03-19T06:47:30",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 122798,
+    "ships_left": 0,
+    "duration_seconds": 104.7
+  },
+  {
+    "timestamp": "2026-03-19T00:46:15",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 119929,
+    "ships_left": 0,
+    "duration_seconds": 121.5
+  },
+  {
+    "timestamp": "2026-03-19T10:35:22",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 113198,
+    "ships_left": 0,
+    "duration_seconds": 121.1
+  },
+  {
+    "timestamp": "2026-03-19T09:37:07",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 112498,
+    "ships_left": 0,
+    "duration_seconds": 103.9
+  },
+  {
+    "timestamp": "2026-03-19T09:30:42",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 109034,
+    "ships_left": 0,
+    "duration_seconds": 114.0
+  },
+  {
+    "timestamp": "2026-03-19T10:45:15",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 108612,
+    "ships_left": 0,
+    "duration_seconds": 115.7
+  },
+  {
+    "timestamp": "2026-03-19T09:48:23",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 108031,
+    "ships_left": 0,
+    "duration_seconds": 104.0
+  },
+  {
+    "timestamp": "2026-03-19T09:35:22",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 107792,
+    "ships_left": 0,
+    "duration_seconds": 114.0
+  },
+  {
+    "timestamp": "2026-03-19T09:39:03",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 104673,
+    "ships_left": 0,
+    "duration_seconds": 114.4
+  },
+  {
+    "timestamp": "2026-03-19T09:42:54",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 101235,
+    "ships_left": 0,
+    "duration_seconds": 112.7
+  },
+  {
+    "timestamp": "2026-03-19T09:41:00",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 99224,
+    "ships_left": 0,
+    "duration_seconds": 115.7
+  },
+  {
+    "timestamp": "2026-03-19T09:50:27",
+    "reason": "ships_depleted",
+    "level": 6,
+    "wave": 6,
+    "score": 93829,
+    "ships_left": 0,
+    "duration_seconds": 122.6
+  },
+  {
+    "timestamp": "2026-03-19T09:31:32",
+    "reason": "ships_depleted",
+    "level": 2,
+    "wave": 2,
+    "score": 52580,
+    "ships_left": 0,
+    "duration_seconds": 48.4
+  },
+  {
+    "timestamp": "2026-03-19T04:42:14",
+    "reason": "ships_depleted",
+    "level": 2,
+    "wave": 2,
+    "score": 51654,
+    "ships_left": 0,
+    "duration_seconds": 51.9
+  },
+  {
+    "timestamp": "2026-03-19T00:42:34",
+    "reason": "powerups_depleted",
+    "level": 2,
+    "wave": 2,
+    "score": 10458,
+    "ships_left": 4,
+    "duration_seconds": 18.7
+  },
+  {
+    "timestamp": "2026-03-19T09:27:21",
+    "reason": "ships_depleted",
+    "level": 1,
+    "wave": 1,
+    "score": 10950,
+    "ships_left": 0,
+    "duration_seconds": 53.9
+  },
+  {
+    "timestamp": "2026-03-19T00:40:26",
+    "reason": "powerups_depleted",
+    "level": 1,
+    "wave": 1,
+    "score": 10500,
+    "ships_left": 4,
+    "duration_seconds": 16.0
+  },
+  {
+    "timestamp": "2026-03-19T09:25:29",
+    "reason": "ships_depleted",
+    "level": 1,
+    "wave": 1,
+    "score": 9700,
+    "ships_left": 0,
+    "duration_seconds": 52.7
+  },
+  {
+    "timestamp": "2026-03-19T00:42:49",
+    "reason": "powerups_depleted",
+    "level": 1,
+    "wave": 1,
+    "score": 9500,
+    "ships_left": 4,
+    "duration_seconds": 13.0
+  },
+  {
+    "timestamp": "2026-03-19T00:43:01",
+    "reason": "powerups_depleted",
+    "level": 1,
+    "wave": 1,
+    "score": 8250,
+    "ships_left": 4,
+    "duration_seconds": 10.7
+  },
+  {
+    "timestamp": "2026-03-19T09:28:19",
+    "reason": "ships_depleted",
+    "level": 1,
+    "wave": 1,
+    "score": 7700,
+    "ships_left": 0,
+    "duration_seconds": 56.0
+  },
+  {
+    "timestamp": "2026-03-19T09:26:26",
+    "reason": "ships_depleted",
+    "level": 1,
+    "wave": 1,
+    "score": 7150,
+    "ships_left": 0,
+    "duration_seconds": 56.3
+  }
+]
